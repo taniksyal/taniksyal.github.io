@@ -1,0 +1,32 @@
+name: Add NYE banner to homepage
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  add-banner:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Insert banner script tag into index.html
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          path = Path("index.html")
+          html = path.read_text(encoding="utf-8")
+          tag = '<script src="/nye-banner.js" defer></script>'
+          if "nye-banner.js" in html:
+              raise SystemExit("Banner script already present")
+          if "</head>" not in html:
+              raise SystemExit("No closing head tag found")
+          html = html.replace("</head>", tag + "\n</head>", 1)
+          path.write_text(html, encoding="utf-8")
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git diff --cached --stat
+          git commit -m "Add New Year's Eve ticket banner to homepage"
+          git push
