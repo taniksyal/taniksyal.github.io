@@ -1,8 +1,5 @@
 (function () {
   "use strict";
-})();
-(function () {
-  "use strict";
 
   var CUTOFF = Date.UTC(2027, 0, 1, 8, 0, 0); // Jan 1, 2027, 12:00 a.m. Pacific
   var STORAGE_KEY = "nyeTicketBannerDismissed";
