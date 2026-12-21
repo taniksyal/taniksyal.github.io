@@ -476,7 +476,6 @@ nav.main a.terms-link span{display:block}
 .limit-msg{display:none;font-size:14px;color:#f3b8ae;font-weight:600;margin:0 0 14px;text-align:center}
 .tips-row{border-top:1px solid var(--line);margin-top:24px;padding-top:16px;text-align:center;color:var(--ink-faint);font-size:14px}
 .tips-row a{font-weight:700}
-.code-block{background:#0d0a06;border:1px solid var(--line);border-radius:10px;padding:16px;overflow:auto;max-height:430px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.55;color:var(--ink-dim);white-space:pre;margin:14px 0 0}
 @media (max-width:560px){.song-panel{padding:22px 18px}.catalog-list{max-height:440px}}
 
 /* ---------- Contact ---------- */
@@ -576,8 +575,6 @@ footer.site ul a:hover{color:var(--gold-bright)}
   .hero-cta .btn{flex:1 1 0;justify-content:center;text-align:center;padding:14px 10px;font-size:12.5px;letter-spacing:.1em}
   .bthanks-actions{flex-wrap:nowrap;gap:8px;align-items:stretch}
   .bthanks-actions .btn{flex:1 1 0;justify-content:center;text-align:center;padding:12px 6px;font-size:11.5px;letter-spacing:.05em}
-  .deploy-actions{flex-wrap:nowrap;gap:8px}
-  .deploy-actions .btn{flex:1 1 0;justify-content:center;text-align:center;padding:13px 8px;font-size:11.5px;letter-spacing:.06em}
   .header-socials-in{flex-wrap:nowrap}
   /* The three header pills share the row evenly and shrink to fit it,
      like the hero buttons above, instead of forcing the row wider
@@ -605,29 +602,6 @@ footer.site ul a:hover{color:var(--gold-bright)}
 .terms-cta h3{font-size:19px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:#fff;margin:0 0 8px}
 .terms-cta p{color:var(--ink-dim);margin:0 auto 18px;max-width:560px}
 
-/* ---------- Deploy / Go Live guide (owner page) ---------- */
-.ready-list{margin:0;padding:0;list-style:none}
-.ready-list li{display:flex;gap:12px;padding:10px 0;border-top:1px solid #241d10;color:var(--ink-dim);font-size:16px}
-.ready-list li:first-child{border-top:none;padding-top:0}
-.ready-list li svg{flex:none;margin-top:4px;color:var(--gold)}
-.ready-list li b{color:var(--ink)}
-.steps{margin:0;padding:0;list-style:none;counter-reset:ghstep;display:grid;gap:22px}
-.step{background:var(--coal);border:1px solid var(--line);border-radius:var(--radius);padding:28px;counter-increment:ghstep}
-.step h3{font-size:18px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#fff;margin:0 0 12px;display:flex;gap:14px;align-items:baseline}
-.step h3::before{content:counter(ghstep);flex:none;width:34px;height:34px;border-radius:50%;background:var(--btn-grad);color:var(--btn-ink);font-size:16px;font-weight:900;display:inline-flex;align-items:center;justify-content:center;align-self:center}
-.step p,.step li{color:var(--ink-dim);font-size:16px}
-.step p{margin:0 0 10px}
-.step p:last-child{margin-bottom:0}
-.step ul{margin:6px 0 0;padding-left:20px}
-.step li{padding:3px 0}
-.step code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14.5px;background:#0d0a06;border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:var(--gold-pale);word-break:break-all}
-.step p code{display:inline-block;margin:2px 0}
-.deploy-note{background:linear-gradient(165deg,#241b08,#171106);border:1px solid var(--gold-deep);border-radius:18px;padding:28px 30px;margin-top:22px}
-.deploy-note h3{font-size:19px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;color:#fff;margin-bottom:10px}
-.deploy-note p{color:var(--ink-dim);margin:0 0 10px}
-.deploy-note p:last-child{margin-bottom:0}
-.deploy-note p strong{color:var(--ink)}
-.deploy-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 
 /* ---------- Lightbox ---------- */
 .lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.93);display:none;align-items:center;justify-content:center;padding:20px}
@@ -1296,151 +1270,6 @@ footer.site ul a:hover{color:var(--gold-bright)}
     </div>
   </div>
 </section>
-<!-- ================= GO LIVE ON GITHUB (OWNER GUIDE) ================= -->
-<section class="page" id="deploy" style="background:var(--sand)">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="kicker">Site owner guide</p>
-      <h2>Go live on GitHub Pages</h2>
-      <p>This page is your publishing checklist. Your site is already built for GitHub Pages: one <strong style="color:var(--brown-ink)">index.html</strong> file plus an <strong style="color:var(--brown-ink)">assets</strong> folder, no build step and no server. A GitHub account and GitHub Pages hosting for a public site are both free. Follow the five steps below once, and the site is live at your own github.io address. Pointing taniksyal.com at it is an optional last step.</p>
-    </div>
-
-    <div class="info-card" style="margin-bottom:26px">
-      <h3>Already done - your site is ready to upload</h3>
-      <ul class="ready-list">
-        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>index.html at the top level.</b> GitHub Pages serves index.html as the home page automatically.</span></li>
-        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Every photo, logo and video thumbnail sits in the assets folder</b> and is linked with a relative path, so the site works at a github.io address and later at taniksyal.com with no changes.</span></li>
-        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>No build step, no database.</b> The booking form still sends straight to your Google Form, and the song request and playlist forms are native to the site - see the upgrade note below the steps.</span></li>
-        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Mobile ready.</b> On a phone the top menu collapses into the gold Menu button (the hamburger) in the header - tap it to open the page list.</span></li>
-      </ul>
-    </div>
-
-    <ol class="steps">
-      <li class="step">
-        <h3>Create your free GitHub account</h3>
-        <p>You do not have a GitHub account yet, so start here. This part has to be done by you: GitHub asks for your email and a password you choose yourself, and sends a verification code to your email.</p>
-        <ul>
-          <li>Go to <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a> and choose <b>Sign up</b>.</li>
-          <li>Use your email, <code>taniksyal@gmail.com</code>, create a password, and pick a username. <code>taniksyal</code> is a good choice if it is available: your free site address is built from it.</li>
-          <li>Enter the verification code GitHub emails you, then sign in. Leave the free plan selected - you do not need a paid plan.</li>
-        </ul>
-      </li>
-      <li class="step">
-        <h3>Create the repository for the site</h3>
-        <p>A repository (repo) is just the folder on GitHub that holds your site files.</p>
-        <ul>
-          <li>Signed in, click the <b>+</b> at the top right and choose <b>New repository</b>.</li>
-          <li>Name it exactly your username followed by .github.io, for example <code>taniksyal.github.io</code>. A repo with that name becomes your main site, live at <code>https://taniksyal.github.io</code>.</li>
-          <li>Set it to <b>Public</b> (required for free GitHub Pages), leave the other options off, and click <b>Create repository</b>.</li>
-        </ul>
-      </li>
-      <li class="step">
-        <h3>Upload the site files</h3>
-        <p>Upload exactly what this site is made of - nothing needs to be converted or zipped.</p>
-        <ul>
-          <li>In the new repo, click <b>Add file</b>, then <b>Upload files</b>.</li>
-          <li>Drag in <code>index.html</code> and the whole <code>assets</code> folder, so the repo shows index.html at the top and an assets folder beside it.</li>
-          <li>For search engines: also copy <code>sitemap.xml</code> and <code>robots.txt</code> out of the assets folder and upload them at the top level too, beside index.html. Google looks for them at taniksyal.com/sitemap.xml and taniksyal.com/robots.txt.</li>
-          <li>Click <b>Commit changes</b> at the bottom. That is your site saved on GitHub.</li>
-        </ul>
-        <p style="margin-top:10px">Updating the site later is the same move: upload the newer index.html or assets and commit, and Pages republishes in about a minute.</p>
-      </li>
-      <li class="step">
-        <h3>Turn on GitHub Pages</h3>
-        <ul>
-          <li>In the repo, open <b>Settings</b>, then <b>Pages</b> in the left sidebar.</li>
-          <li>Under <b>Build and deployment</b>, set Source to <b>Deploy from a branch</b>, branch <b>main</b>, folder <b>/ (root)</b>, then <b>Save</b>.</li>
-          <li>Wait a minute or two and refresh that Pages screen. GitHub shows your live address, <code>https://taniksyal.github.io</code> - open it and tap through every page, including the booking form and the mobile Menu button.</li>
-        </ul>
-      </li>
-      <li class="step">
-        <h3>Optional, later: use taniksyal.com</h3>
-        <p>Only do this when you are ready to move the live domain over. Your domain is registered at Squarespace and already paid for this year, so there is no rush, and the github.io address keeps working in the meantime.</p>
-        <ul>
-          <li>In the repo: <b>Settings</b> then <b>Pages</b>, enter <code>taniksyal.com</code> under <b>Custom domain</b> and save.</li>
-          <li>At your domain provider, point the domain to GitHub Pages with A records to <code>185.199.108.153</code>, <code>185.199.109.153</code>, <code>185.199.110.153</code> and <code>185.199.111.153</code>, plus a CNAME for <code>www</code> pointing to <code>taniksyal.github.io</code>.</li>
-          <li>Once the domain connects (this can take a few hours), tick <b>Enforce HTTPS</b> on the same Pages screen so the site loads securely.</li>
-        </ul>
-      </li>
-    </ol>
-
-        <div class="deploy-note">
-      <h3>One more upgrade: make the song forms fully live</h3>
-      <p>The Live Song Request and Your Event Playlist pages are now native forms on this site - no Google embed. They already browse and pick from your real catalog (all 581 songs, copied from the Catalog tab on November 6, 2026). One small change inside each Apps Script project makes them <strong>fully live</strong>: the forms then read the catalog fresh from the sheet on every visit, and submissions land in exactly the same place they do today (live requests in the Requests tab, playlist selections the same way as now). No site change is needed afterwards - the forms detect the upgrade on their own.</p>
-      <p><strong>Why the step is needed:</strong> your catalog sheet is private, so a web page cannot read it directly, and the two scripts currently only answer inside their own pages (they have no doPost - checked November 6, 2026). The code below adds that missing door, and nothing else changes.</p>
-      <p><strong>Do this once in EACH project</strong> (the Live Song Request project and the Song Selection project), at script.google.com:</p>
-      <ul style="margin:6px 0 0;padding-left:20px;color:var(--ink-dim);font-size:16px">
-        <li style="padding:3px 0">Open the project, then Code.gs.</li>
-        <li style="padding:3px 0">Find the existing <code>function doGet(e)</code> and add this as its very first line, just inside the opening brace: <code>var apiOut = tanikApiGet_(e); if (apiOut) return apiOut;</code></li>
-        <li style="padding:3px 0">Paste the code below at the very end of Code.gs.</li>
-        <li style="padding:3px 0">Deploy, then Manage deployments, then the pencil icon, set Version to <b>New version</b>, and Deploy. The web address stays the same.</li>
-        <li style="padding:3px 0">Repeat for the second project. Then open the site's Live Request and Playlist pages - the catalog line at the top of each form will say "Live from my catalog".</li>
-      </ul>
-      <pre class="code-block" aria-label="Apps Script code to add">// Tanik Syal Music - live API for the native song forms on the website.
-// 1) Add this as the FIRST line inside the existing doGet function:
-//      var apiOut = tanikApiGet_(e); if (apiOut) return apiOut;
-// 2) Paste everything below at the END of Code.gs.
-// 3) Deploy &gt; Manage deployments &gt; Edit &gt; Version: New version &gt; Deploy.
-
-function tanikApiGet_(e) {
-  var params = (e &amp;&amp; e.parameter) || {};
-  if (params.api !== 'catalog') return null;
-  var songs = null;
-  try { songs = getSongList(); } catch (err) {}
-  if (!songs) { try { songs = getSongSelectionCatalog(); } catch (err2) {} }
-  var json = JSON.stringify(songs || []);
-  if (params.callback) {
-    var cb = String(params.callback).replace(/[^\w.$]/g, '');
-    return ContentService.createTextOutput(cb + '(' + json + ')')
-      .setMimeType(ContentService.MimeType.JAVASCRIPT);
-  }
-  return ContentService.createTextOutput(json)
-    .setMimeType(ContentService.MimeType.JSON);
-}
-
-function doPost(e) {
-  try {
-    var data = JSON.parse(e.postData.contents);
-    if (data.type === 'live') {
-      submitRequest({
-        userName: data.userName,
-        selectedSong: data.selectedSong,
-        movie: data.movie,
-        freeForm: data.freeForm
-      });
-    } else if (data.type === 'playlist') {
-      submitSongSelection({
-        userName: data.userName,
-        userEmail: data.userEmail,
-        eventDate: data.eventDate,
-        songs: data.songs
-      });
-    } else {
-      throw new Error('Unknown type');
-    }
-    return ContentService.createTextOutput(JSON.stringify({ ok: true }))
-      .setMimeType(ContentService.MimeType.JSON);
-  } catch (err) {
-    return ContentService.createTextOutput(JSON.stringify({ ok: false, error: String(err) }))
-      .setMimeType(ContentService.MimeType.JSON);
-  }
-}</pre>
-      <div class="deploy-actions">
-        <a class="btn btn-gold" href="data:text/plain;base64,VEFOSUsgU1lBTCBNVVNJQyAtIE1BS0UgVEhFIFNPTkcgRk9STVMgRlVMTFkgTElWRQo9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoKVGhlIExpdmUgU29uZyBSZXF1ZXN0IGFuZCBZb3VyIEV2ZW50IFBsYXlsaXN0IHBhZ2VzIG9uIHRoZSBzaXRlIGFyZSBuYXRpdmUKZm9ybXMgKG5vIEdvb2dsZSBlbWJlZCkuIFRoZXkgYnJvd3NlIGFuZCBwaWNrIGZyb20gdGhlIHJlYWwgY2F0YWxvZwooNTgxIHNvbmdzLCBjb3BpZWQgZnJvbSB0aGUgQ2F0YWxvZyB0YWIgb24gTm92ZW1iZXIgNiwgMjAyNikuCgpPbmUgc21hbGwgY2hhbmdlIGluc2lkZSBFQUNIIEFwcHMgU2NyaXB0IHByb2plY3QgbWFrZXMgdGhlbSBmdWxseSBsaXZlOgotIHRoZSBmb3JtcyByZWFkIHRoZSBjYXRhbG9nIGZyZXNoIGZyb20gdGhlIHNoZWV0IG9uIGV2ZXJ5IHZpc2l0LCBhbmQKLSBzdWJtaXNzaW9ucyBsYW5kIGluIGV4YWN0bHkgdGhlIHNhbWUgcGxhY2UgdGhleSBkbyB0b2RheQogIChsaXZlIHJlcXVlc3RzIGluIHRoZSBSZXF1ZXN0cyB0YWI7IHBsYXlsaXN0IHNlbGVjdGlvbnMgdGhlIHNhbWUgd2F5KS4KCldoeTogdGhlIGNhdGFsb2cgc2hlZXQgaXMgcHJpdmF0ZSwgc28gYSB3ZWIgcGFnZSBjYW5ub3QgcmVhZCBpdCBkaXJlY3RseSwKYW5kIHRoZSBzY3JpcHRzIGN1cnJlbnRseSBvbmx5IGFuc3dlciBpbnNpZGUgdGhlaXIgb3duIHBhZ2VzIChubyBkb1Bvc3QpLgpUaGUgY29kZSBiZWxvdyBhZGRzIHRoYXQgbWlzc2luZyBkb29yLiBOb3RoaW5nIGVsc2UgY2hhbmdlcywgYW5kIHRoZSBzaXRlCm5lZWRzIG5vIGZ1cnRoZXIgY2hhbmdlIC0gdGhlIGZvcm1zIGRldGVjdCB0aGUgdXBncmFkZSBvbiB0aGVpciBvd24uCgpETyBUSElTIE9OQ0UgSU4gRUFDSCBQUk9KRUNUIChMaXZlIFNvbmcgUmVxdWVzdCwgYW5kIFNvbmcgU2VsZWN0aW9uKQphdCBzY3JpcHQuZ29vZ2xlLmNvbToKCjEuIE9wZW4gdGhlIHByb2plY3QsIHRoZW4gQ29kZS5ncy4KMi4gRmluZCB0aGUgZXhpc3RpbmcgIGZ1bmN0aW9uIGRvR2V0KGUpICBhbmQgYWRkIHRoaXMgYXMgaXRzIHZlcnkgZmlyc3QKICAgbGluZSwganVzdCBpbnNpZGUgdGhlIG9wZW5pbmcgYnJhY2U6CgogICAgIHZhciBhcGlPdXQgPSB0YW5pa0FwaUdldF8oZSk7IGlmIChhcGlPdXQpIHJldHVybiBhcGlPdXQ7CgozLiBQYXN0ZSB0aGUgY29kZSBiZWxvdyBhdCB0aGUgdmVyeSBlbmQgb2YgQ29kZS5ncy4KNC4gRGVwbG95ID4gTWFuYWdlIGRlcGxveW1lbnRzID4gcGVuY2lsIGljb24gPiBWZXJzaW9uOiBOZXcgdmVyc2lvbiA+CiAgIERlcGxveS4gVGhlIHdlYiBhZGRyZXNzICgvZXhlYyBVUkwpIHN0YXlzIHRoZSBzYW1lLgo1LiBSZXBlYXQgZm9yIHRoZSBzZWNvbmQgcHJvamVjdC4KNi4gT3BlbiB0aGUgc2l0ZSdzIExpdmUgUmVxdWVzdCBhbmQgUGxheWxpc3QgcGFnZXMgLSB0aGUgbGluZSBhdCB0aGUgdG9wCiAgIG9mIGVhY2ggZm9ybSB3aWxsIHNheSAiTGl2ZSBmcm9tIG15IGNhdGFsb2ciIG9uY2UgaXQgaXMgd29ya2luZy4KCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KQ09ERSBUTyBQQVNURSBBVCBUSEUgRU5EIE9GIENvZGUuZ3MgKGluIGVhY2ggcHJvamVjdCkKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKLy8gVGFuaWsgU3lhbCBNdXNpYyAtIGxpdmUgQVBJIGZvciB0aGUgbmF0aXZlIHNvbmcgZm9ybXMgb24gdGhlIHdlYnNpdGUuCi8vIDEpIEFkZCB0aGlzIGFzIHRoZSBGSVJTVCBsaW5lIGluc2lkZSB0aGUgZXhpc3RpbmcgZG9HZXQgZnVuY3Rpb246Ci8vICAgICAgdmFyIGFwaU91dCA9IHRhbmlrQXBpR2V0XyhlKTsgaWYgKGFwaU91dCkgcmV0dXJuIGFwaU91dDsKLy8gMikgUGFzdGUgZXZlcnl0aGluZyBiZWxvdyBhdCB0aGUgRU5EIG9mIENvZGUuZ3MuCi8vIDMpIERlcGxveSA+IE1hbmFnZSBkZXBsb3ltZW50cyA+IEVkaXQgPiBWZXJzaW9uOiBOZXcgdmVyc2lvbiA+IERlcGxveS4KCmZ1bmN0aW9uIHRhbmlrQXBpR2V0XyhlKSB7CiAgdmFyIHBhcmFtcyA9IChlICYmIGUucGFyYW1ldGVyKSB8fCB7fTsKICBpZiAocGFyYW1zLmFwaSAhPT0gJ2NhdGFsb2cnKSByZXR1cm4gbnVsbDsKICB2YXIgc29uZ3MgPSBudWxsOwogIHRyeSB7IHNvbmdzID0gZ2V0U29uZ0xpc3QoKTsgfSBjYXRjaCAoZXJyKSB7fQogIGlmICghc29uZ3MpIHsgdHJ5IHsgc29uZ3MgPSBnZXRTb25nU2VsZWN0aW9uQ2F0YWxvZygpOyB9IGNhdGNoIChlcnIyKSB7fSB9CiAgdmFyIGpzb24gPSBKU09OLnN0cmluZ2lmeShzb25ncyB8fCBbXSk7CiAgaWYgKHBhcmFtcy5jYWxsYmFjaykgewogICAgdmFyIGNiID0gU3RyaW5nKHBhcmFtcy5jYWxsYmFjaykucmVwbGFjZSgvW15cdy4kXS9nLCAnJyk7CiAgICByZXR1cm4gQ29udGVudFNlcnZpY2UuY3JlYXRlVGV4dE91dHB1dChjYiArICcoJyArIGpzb24gKyAnKScpCiAgICAgIC5zZXRNaW1lVHlwZShDb250ZW50U2VydmljZS5NaW1lVHlwZS5KQVZBU0NSSVBUKTsKICB9CiAgcmV0dXJuIENvbnRlbnRTZXJ2aWNlLmNyZWF0ZVRleHRPdXRwdXQoanNvbikKICAgIC5zZXRNaW1lVHlwZShDb250ZW50U2VydmljZS5NaW1lVHlwZS5KU09OKTsKfQoKZnVuY3Rpb24gZG9Qb3N0KGUpIHsKICB0cnkgewogICAgdmFyIGRhdGEgPSBKU09OLnBhcnNlKGUucG9zdERhdGEuY29udGVudHMpOwogICAgaWYgKGRhdGEudHlwZSA9PT0gJ2xpdmUnKSB7CiAgICAgIHN1Ym1pdFJlcXVlc3QoewogICAgICAgIHVzZXJOYW1lOiBkYXRhLnVzZXJOYW1lLAogICAgICAgIHNlbGVjdGVkU29uZzogZGF0YS5zZWxlY3RlZFNvbmcsCiAgICAgICAgbW92aWU6IGRhdGEubW92aWUsCiAgICAgICAgZnJlZUZvcm06IGRhdGEuZnJlZUZvcm0KICAgICAgfSk7CiAgICB9IGVsc2UgaWYgKGRhdGEudHlwZSA9PT0gJ3BsYXlsaXN0JykgewogICAgICBzdWJtaXRTb25nU2VsZWN0aW9uKHsKICAgICAgICB1c2VyTmFtZTogZGF0YS51c2VyTmFtZSwKICAgICAgICB1c2VyRW1haWw6IGRhdGEudXNlckVtYWlsLAogICAgICAgIGV2ZW50RGF0ZTogZGF0YS5ldmVudERhdGUsCiAgICAgICAgc29uZ3M6IGRhdGEuc29uZ3MKICAgICAgfSk7CiAgICB9IGVsc2UgewogICAgICB0aHJvdyBuZXcgRXJyb3IoJ1Vua25vd24gdHlwZScpOwogICAgfQogICAgcmV0dXJuIENvbnRlbnRTZXJ2aWNlLmNyZWF0ZVRleHRPdXRwdXQoSlNPTi5zdHJpbmdpZnkoeyBvazogdHJ1ZSB9KSkKICAgICAgLnNldE1pbWVUeXBlKENvbnRlbnRTZXJ2aWNlLk1pbWVUeXBlLkpTT04pOwogIH0gY2F0Y2ggKGVycikgewogICAgcmV0dXJuIENvbnRlbnRTZXJ2aWNlLmNyZWF0ZVRleHRPdXRwdXQoSlNPTi5zdHJpbmdpZnkoeyBvazogZmFsc2UsIGVycm9yOiBTdHJpbmcoZXJyKSB9KSkKICAgICAgLnNldE1pbWVUeXBlKENvbnRlbnRTZXJ2aWNlLk1pbWVUeXBlLkpTT04pOwogIH0KfQo=" download>Download the Apps Script Code</a>
-        <a class="btn btn-outline" href="https://script.google.com" target="_blank" rel="noopener">Open Apps Script</a>
-      </div>
-    </div>
-
-<div class="deploy-note">
-      <h3>Keep this guide with the site files</h3>
-      <p>The same steps are in a plain text file you can download and keep next to index.html and the assets folder, so whoever uploads the site has them at hand.</p>
-      <div class="deploy-actions">
-        <a class="btn btn-gold" href="data:text/plain;base64,VEFOSUsgU1lBTCBNVVNJQyAtIEdPIExJVkUgT04gR0lUSFVCIFBBR0VTCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoKWW91ciBzaXRlIGlzIHJlYWR5IHRvIHVwbG9hZCBhcy1pczoKLSBpbmRleC5odG1sICh0aGUgd2hvbGUgc2l0ZSwgYXQgdGhlIHRvcCBsZXZlbCkKLSBhc3NldHMvIGZvbGRlciAoZXZlcnkgcGhvdG8sIGxvZ28gYW5kIHZpZGVvIHRodW1ibmFpbCkKTm8gYnVpbGQgc3RlcCwgbm8gc2VydmVyLCBubyBkYXRhYmFzZS4gTGlua3MgYXJlIHJlbGF0aXZlIHBhdGhzLCBzbyB0aGUKc2l0ZSB3b3JrcyBhdCBhIGdpdGh1Yi5pbyBhZGRyZXNzIGFuZCBsYXRlciBhdCB0YW5pa3N5YWwuY29tIHVuY2hhbmdlZC4KQSBHaXRIdWIgYWNjb3VudCBhbmQgR2l0SHViIFBhZ2VzIGZvciBhIHB1YmxpYyByZXBvc2l0b3J5IGFyZSBmcmVlLgoKU1RFUCAxIC0gQ1JFQVRFIFlPVVIgR0lUSFVCIEFDQ09VTlQgKHlvdSBkbyB0aGlzIHBhcnQgeW91cnNlbGYpCi0gR28gdG8gaHR0cHM6Ly9naXRodWIuY29tL3NpZ251cAotIFNpZ24gdXAgd2l0aCB0YW5pa3N5YWxAZ21haWwuY29tLCBjaG9vc2UgeW91ciBvd24gcGFzc3dvcmQsIGFuZCBwaWNrIGEKICB1c2VybmFtZS4gInRhbmlrc3lhbCIgaXMgYSBnb29kIGNob2ljZSBpZiBhdmFpbGFibGUsIGJlY2F1c2UgeW91ciBmcmVlCiAgc2l0ZSBhZGRyZXNzIGlzIGJ1aWx0IGZyb20gaXQuCi0gRW50ZXIgdGhlIHZlcmlmaWNhdGlvbiBjb2RlIEdpdEh1YiBlbWFpbHMgeW91LiBTdGF5IG9uIHRoZSBmcmVlIHBsYW4uCgpTVEVQIDIgLSBDUkVBVEUgVEhFIFJFUE9TSVRPUlkKLSBTaWduZWQgaW4sIGNsaWNrIHRoZSArIGF0IHRoZSB0b3AgcmlnaHQsIHRoZW4gIk5ldyByZXBvc2l0b3J5Ii4KLSBOYW1lIGl0IGV4YWN0bHk6IDx5b3VyLXVzZXJuYW1lPi5naXRodWIuaW8KICBFeGFtcGxlOiB0YW5pa3N5YWwuZ2l0aHViLmlvCi0gU2V0IGl0IHRvIFB1YmxpYyAocmVxdWlyZWQgZm9yIGZyZWUgR2l0SHViIFBhZ2VzKSwgbGVhdmUgb3RoZXIgb3B0aW9ucwogIG9mZiwgYW5kIGNsaWNrICJDcmVhdGUgcmVwb3NpdG9yeSIuCgpTVEVQIDMgLSBVUExPQUQgVEhFIFNJVEUgRklMRVMKLSBJbiB0aGUgcmVwbywgY2xpY2sgIkFkZCBmaWxlIiwgdGhlbiAiVXBsb2FkIGZpbGVzIi4KLSBEcmFnIGluIGluZGV4Lmh0bWwgYW5kIHRoZSB3aG9sZSBhc3NldHMgZm9sZGVyLiBUaGUgcmVwbyBzaG91bGQgc2hvdwogIGluZGV4Lmh0bWwgYXQgdGhlIHRvcCBsZXZlbCB3aXRoIHRoZSBhc3NldHMgZm9sZGVyIGJlc2lkZSBpdC4KLSBDbGljayAiQ29tbWl0IGNoYW5nZXMiLgotIFRvIHVwZGF0ZSB0aGUgc2l0ZSBsYXRlcjogdXBsb2FkIHRoZSBuZXdlciBmaWxlcyB0aGUgc2FtZSB3YXkgYW5kCiAgY29tbWl0LiBQYWdlcyByZXB1Ymxpc2hlcyBpbiBhYm91dCBhIG1pbnV0ZS4KClNURVAgNCAtIFRVUk4gT04gR0lUSFVCIFBBR0VTCi0gSW4gdGhlIHJlcG86IFNldHRpbmdzLCB0aGVuIFBhZ2VzIChsZWZ0IHNpZGViYXIpLgotIFVuZGVyICJCdWlsZCBhbmQgZGVwbG95bWVudCI6IFNvdXJjZSA9ICJEZXBsb3kgZnJvbSBhIGJyYW5jaCIsCiAgQnJhbmNoID0gbWFpbiwgRm9sZGVyID0gLyAocm9vdCkuIENsaWNrIFNhdmUuCi0gV2FpdCAxLTIgbWludXRlcywgcmVmcmVzaCB0aGUgUGFnZXMgc2NyZWVuLCBhbmQgb3BlbiB5b3VyIGxpdmUKICBhZGRyZXNzOiBodHRwczovLzx5b3VyLXVzZXJuYW1lPi5naXRodWIuaW8KLSBDaGVjayBldmVyeSBwYWdlIG9uIHlvdXIgcGhvbmUgdG9vLCBpbmNsdWRpbmcgdGhlIGJvb2tpbmcgZm9ybSBhbmQKICB0aGUgTWVudSAoaGFtYnVyZ2VyKSBidXR0b24gaW4gdGhlIGhlYWRlci4KClNURVAgNSAtIE9QVElPTkFMLCBMQVRFUjogVVNFIHRhbmlrc3lhbC5jb20KT25seSB3aGVuIHlvdSBhcmUgcmVhZHkgdG8gbW92ZSB0aGUgbGl2ZSBkb21haW4uIHRhbmlrc3lhbC5jb20gaXMKcmVnaXN0ZXJlZCBhdCBTcXVhcmVzcGFjZSBhbmQgcGFpZCBmb3IgdGhpcyB5ZWFyLCBzbyB0aGVyZSBpcyBubyBydXNoLgotIFJlcG8gU2V0dGluZ3MgPiBQYWdlczogZW50ZXIgdGFuaWtzeWFsLmNvbSB1bmRlciAiQ3VzdG9tIGRvbWFpbiIsIHNhdmUuCi0gQXQgeW91ciBkb21haW4gcHJvdmlkZXIsIGFkZCBBIHJlY29yZHMgZm9yIHRoZSByb290IGRvbWFpbiBwb2ludGluZyB0bzoKICAgIDE4NS4xOTkuMTA4LjE1MwogICAgMTg1LjE5OS4xMDkuMTUzCiAgICAxODUuMTk5LjExMC4xNTMKICAgIDE4NS4xOTkuMTExLjE1MwogIGFuZCBhIENOQU1FIHJlY29yZCBmb3Igd3d3IHBvaW50aW5nIHRvIDx5b3VyLXVzZXJuYW1lPi5naXRodWIuaW8KLSBBZnRlciB0aGUgZG9tYWluIGNvbm5lY3RzIChjYW4gdGFrZSBhIGZldyBob3VycyksIHRpY2sgIkVuZm9yY2UgSFRUUFMiCiAgb24gdGhlIFBhZ2VzIHNldHRpbmdzIHNjcmVlbi4KCk5vdGVzCi0gVGhlIGJvb2tpbmcgZm9ybSBzdGlsbCBzdWJtaXRzIHRvIHRoZSBzYW1lIEdvb2dsZSBGb3JtLCBzbyBpbnF1aXJ5CiAgZW1haWxzIGtlZXAgYXJyaXZpbmcgaW4gR21haWwgYW5kIHJlc3BvbnNlcyBzdGF5IHZpc2libGUgaW4gR29vZ2xlCiAgRm9ybXMsIGV4YWN0bHkgYXMgb24gdGhlIGN1cnJlbnQgc2l0ZS4KLSBUaGUgTGl2ZSBTb25nIFJlcXVlc3QgYW5kIFlvdXIgRXZlbnQgUGxheWxpc3QgdG9vbHMgYXJlIGVtYmVkZGVkIGZyb20KICBHb29nbGUgQXBwcyBTY3JpcHQgYW5kIGtlZXAgd29ya2luZyB1bmNoYW5nZWQgb24gR2l0SHViIFBhZ2VzLgo=" download>Download the GitHub Guide</a>
-        <a class="btn btn-outline" href="https://github.com/signup" target="_blank" rel="noopener">Start: Create GitHub Account</a>
-      </div>
-    </div>
-  </div>
-</section>
 </main>
 
 <!-- ================= FOOTER ================= -->
@@ -1590,7 +1419,7 @@ mobileNav.querySelectorAll("a").forEach(function (a) {
 });
 
 /* ============ Page router: one page at a time, like separate pages ============ */
-var PAGES = ["home", "about", "photos", "videos", "pricing", "terms", "reviews", "live-request", "playlist", "contact", "deploy"];
+var PAGES = ["home", "about", "photos", "videos", "pricing", "terms", "reviews", "live-request", "playlist", "contact"];
 function showPage() {
   var h = (window.location.hash || "#home").slice(1);
   if (h === "requests") h = "live-request"; /* old combined requests link */
@@ -1852,8 +1681,7 @@ if (bookingForm) {
 /* ============ Native song tools: catalog + Live Request + Playlist ============
    Both tools read the same catalog (Catalog tab of the "Catalog and Requests"
    spreadsheet). Each tool first tries its Apps Script endpoint with
-   ?api=catalog: once the script carries the small API addition from the
-   owner guide, the endpoint returns the live catalog as JSON and the same
+   ?api=catalog: the endpoint returns the live catalog as JSON and the same
    endpoint accepts submissions. Until then the tools use the built-in copy
    of the catalog below (read from the sheet on November 6, 2026) and hand
    the finished request to the original tool for the final send, so nothing
